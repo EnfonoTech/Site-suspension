@@ -1,0 +1,56 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-11-10 14:41:09.196274",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "is_suspended",
+  "suspension_reason",
+  "whatsapp_number"
+ ],
+ "fields": [
+  {
+   "fieldname": "suspension_reason",
+   "fieldtype": "Small Text",
+   "label": "Suspension Reason"
+  },
+  {
+   "default": "919496549065",
+   "fieldname": "whatsapp_number",
+   "fieldtype": "Data",
+   "label": "WhatsApp Number"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_suspended",
+   "fieldtype": "Check",
+   "label": "Site is Suspended"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-11-10 23:54:23.057594",
+ "modified_by": "Administrator",
+ "module": "Site Suspension",
+ "name": "Site Suspension Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "Administrator",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

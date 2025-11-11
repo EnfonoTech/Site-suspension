@@ -5,6 +5,9 @@ app_description = "For Suspenting Sites by administrator"
 app_email = "ramees@enfono.com"
 app_license = "mit"
 
+before_request = ["site_suspension.api.check_suspension"]
+after_request = ["site_suspension.api.force_redirect_after_request"]
+app_include_js = ["/assets/site_suspension/js/suspension_check.js"]
 # Apps
 # ------------------
 
@@ -137,13 +140,11 @@ app_license = "mit"
 # ---------------
 # Hook on document methods and events
 
-# doc_events = {
-# 	"*": {
-# 		"on_update": "method",
-# 		"on_cancel": "method",
-# 		"on_trash": "method"
-# 	}
-# }
+doc_events = {
+	"Site Suspension Settings": {
+		"on_update": "site_suspension.api.broadcast_status_change"
+	}
+}
 
 # Scheduled Tasks
 # ---------------
