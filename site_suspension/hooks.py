@@ -149,23 +149,11 @@ doc_events = {
 # Scheduled Tasks
 # ---------------
 
-# scheduler_events = {
-# 	"all": [
-# 		"site_suspension.tasks.all"
-# 	],
-# 	"daily": [
-# 		"site_suspension.tasks.daily"
-# 	],
-# 	"hourly": [
-# 		"site_suspension.tasks.hourly"
-# 	],
-# 	"weekly": [
-# 		"site_suspension.tasks.weekly"
-# 	],
-# 	"monthly": [
-# 		"site_suspension.tasks.monthly"
-# 	],
-# }
+scheduler_events = {
+	"hourly": [
+		"site_suspension.tasks.check_auto_suspend_date"
+	],
+}
 
 # Testing
 # -------
